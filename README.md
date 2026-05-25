@@ -1,6 +1,6 @@
 # My First GitHub Repository
 
-Hi! I'm learning GitHub 🚀
+Hi! I'm learning GitHub 
 
 ## Goals
 - Learn GitHub
